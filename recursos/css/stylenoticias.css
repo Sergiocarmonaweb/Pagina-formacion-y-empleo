@@ -1,0 +1,200 @@
+	*{box-sizing: border-box; overflow: auto;}
+
+			header{
+				background-image: url(../img/farola.jpg);
+				color:white;
+			}
+
+			body{
+				max-width: 1300px; 
+				margin: auto; 
+				background-color: #fff;
+			}
+
+			h2, h4{
+				color: #0c71c3;
+			}
+
+			nav{
+				font-weight: bold;
+				margin-top: 1em;
+			}
+
+			.footernav{
+				color: white;
+				margin-left: 200px;
+			}
+			
+
+			nav ul{
+				list-style-type: none;
+				text-align: right;
+				
+				margin: 0;
+				padding: 0;
+				overflow: hidden;
+			}
+
+			nav li{
+				float: left;
+				/*border-left: 1px solid rgba(255, 255, 255, 0.5);*/
+			}
+
+			nav li a, .dropbtn{
+				display: inline-block;
+				text-transform: uppercase;
+				text-align: center;
+				padding: 1em 0.7em;
+				text-decoration: none;
+			} 
+
+			/*nav a{
+				display: block;
+				padding: 0.5em;
+				background-color: #1b567b;
+			}*/
+
+			nav li a:hover, .dropdown:hover .dropbtn {
+				text-decoration: underline;
+				color: #0c71c3;
+				transition-duration: 1s;
+			}
+
+			.dropdown {
+			/*position: relative;*/
+				display: inline-block;
+				}
+
+			/*.dropdown-content {
+				display: none;
+				position: absolute;
+				background-color: #1c455f;
+				min-width: 160px;
+				box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+				z-index: 1;
+				text-transform: none;
+			}*/
+
+			.dropdown-content a{
+				display: block;
+				color: white;
+				
+				text-align: left;
+				padding: 12px 16px;
+				text-decoration: none;
+			}
+
+		/*	.dropbtn {
+				color: black;
+				background-color: blue;
+				padding: 16px;
+				font-size: 16px;
+				border: none;
+				cursor: pointer;
+			}
+*/
+			.dropdown:hover .dropdown-content {
+				display: block;
+			}
+
+			.sticky{
+                position: sticky;
+                top: 0;
+				z-index: 1000;
+            }
+
+			main{
+				margin: 0 1.5em 0 1.5em;
+			}
+
+			main a{
+				text-decoration: none;
+				color: #333;
+			}
+
+			a:hover .caja{
+				/*background-color: aqua;*/
+				box-shadow: 2px 2px 5px blue;
+			}
+
+			a:hover .caja img{
+				opacity: 0.5;
+			}
+
+			section{
+				clear: both; 
+				padding: 1em;
+				/*border:2px solid greenyellow; */
+			}
+
+			article{
+				/*border:1px solid darkred;*/
+			}
+
+			footer{
+				background-color: #97bdfb; 
+				color:white;
+			}
+
+			footer a{
+				color: white;
+			}
+
+			.footernav a:hover{
+				text-decoration: none;
+				color: lightgrey;
+				transition-duration: 1s;
+			}
+			
+
+			.logosf img{
+				width: 100%; 
+				vertical-align: center;
+			}
+
+			.cajagrande{
+				margin: 1em;
+				box-shadow: 0px 2px 5px 2px lightgray;
+				padding: 1em;
+			}
+
+			
+				.material-symbols-outlined {
+				font-variation-settings:
+				'FILL' 0,
+				'wght' 400,
+				'GRAD' 0,
+				'opsz' 1
+				}
+				
+				h5{
+					white-space: nowrap;
+					overflow: hidden;
+					text-overflow: ellipsis;
+					line-clamp: 2;
+					box-orient: vertical;
+					height: 1em;
+					margin-left: 5px;
+				}
+
+				.button {
+					background-color: white;
+					border: 1px solid #97bdfb;
+					color: #97bdfb;
+					padding: 10px 20px;
+					text-align: center;
+					text-decoration: none;
+					display: inline-block;
+					font-size: 16px;
+					margin: 4px 2px;
+					cursor: pointer;
+					}
+
+					.button:hover{
+						background-color: #eee;
+						border: 0;
+					}
+
+
+
+			

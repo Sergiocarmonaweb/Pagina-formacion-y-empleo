@@ -1,0 +1,293 @@
+	*{box-sizing: border-box; overflow: auto;}
+
+			header{
+				background-color: skyblue; 
+				color:white;
+			}
+
+			body{
+				max-width: 1300px; 
+				margin: auto; 
+				background-color: #fff;
+				font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+			}
+
+			nav{
+				background-color: #1b567b;
+			}
+
+			nav ul{
+				list-style-type: none;
+				text-align: right;
+				
+				margin: 0;
+				padding: 0;
+				overflow: hidden;
+			}
+
+			nav li{
+				float: left;
+				border-left: 1px solid rgba(255, 255, 255, 0.5);
+			}
+
+			nav li a, .dropbtn{
+				color: white;
+				display: inline-block;
+				text-transform: uppercase;
+				text-align: center;
+				padding: 1em 0.7em;
+				text-decoration: none;
+			}
+
+			/*nav a{
+				display: block;
+				padding: 0.5em;
+				background-color: #1b567b;
+			}*/
+
+			nav li a:hover, .dropdown:hover .dropbtn {
+				background-color: #1c455f;
+			}
+
+			.dropdown {
+			/*position: relative;*/
+				display: inline-block;
+				}
+
+			.dropdown-content {
+				display: none;
+				position: absolute;
+				background-color: #1c455f;
+				min-width: 160px;
+				box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+			/*	padding: 12px 16px; */
+				z-index: 1;
+				text-transform: none;
+			}
+
+			.dropdown-content a{
+				display: block;
+				color: white;
+				
+				text-align: left;
+				padding: 12px 16px;
+				text-decoration: none;
+			}
+
+		/*	.dropbtn {
+				color: black;
+				background-color: blue;
+				padding: 16px;
+				font-size: 16px;
+				border: none;
+				cursor: pointer;
+			}
+*/
+			.dropdown:hover .dropdown-content {
+				display: block;
+			}
+
+			.sticky{
+                position: sticky;
+                top: 0;
+                background-color: #1b567b;
+				z-index: 1000;
+            }
+
+			main{
+				margin: 0 1.5em 0 1.5em;
+			}
+
+			main a{
+				text-decoration: none;
+				color: #333;
+			}
+
+			a:hover .caja{
+				/*background-color: aqua;*/
+				box-shadow: 2px 2px 5px blue;
+				transition-duration: 2s;
+			}
+
+			a:hover .caja img{
+				opacity: 0.5;
+			}
+
+			section{
+				border:2px solid greenyellow; 
+				clear: both; 
+				padding: 1em;
+			}
+
+			article{
+				border:1px solid darkred;
+			}
+
+			footer{
+				background-color: #eee;
+			}
+
+			h2, h3{
+				font-family: "Kay Pho Du", serif;
+				font-weight: 800;
+				font-style: normal;
+				text-decoration-line: underline;
+			}
+
+			h1{
+				background-image: url(../marca/logocarmona.png);
+				width: 200px;
+				height: 100px;
+				background-size: contain ;
+			}
+
+			.logosf img{
+				width: 100%; 
+				vertical-align: center;
+			}
+
+			.caja{
+				margin: 1em;
+			}
+
+			.fondoblanco{
+				background-color: #fff
+			}
+
+			.th, td{
+				padding: 15px;
+			}
+
+			.caja1{
+				border: 1px solid blue; 
+				margin-top: 1em; 
+				margin-bottom: 1em; 
+				margin-right: 0.5em; 
+				margin-left: 0.5em;
+				padding: 1em 2em 3em 4em;
+			}
+
+			.caja2{
+				border-left: 5px dotted blue; 
+				padding: 1em;
+				margin: 1em;
+				background-color: lightblue;
+			}
+
+			.caja2:hover{
+				background-color: var(--green);
+			}
+
+			.caja3{
+				border: 1px solid blue; 
+				padding: 1em 0.7em;
+				margin: 1em;
+				background-color: lightblue;
+				border-radius: 1em;
+
+			}
+
+			.caja4{
+				background-color: white
+			}
+
+			.caja4:hover{
+				background-color: green;
+			}
+
+			.caja5{
+				background-color: white
+			}
+
+			.caja5:hover{
+				background-color: lightgoldenrodyellow;
+			}
+
+			.caja6{
+				background-color: white
+			}
+
+			.caja6:hover{
+				background-color: lightpink;
+			}
+
+			.grande{
+				text-align: center;
+				padding: 3em;
+				background-color: #eee;
+			}
+
+			.grande, .fondoclarito{
+				background-color: #eee;
+			}
+
+			.sprite01{
+				background-image: url(../img/spriteicon.jpg); 
+				width: 16px; 
+				height: 16px;
+			}
+
+			#btn1{
+				background-position: -20px 0px;
+			}
+
+			#btn2{
+				background-position: -32px 0px;
+			}
+
+			.sprite02{
+				background-image: url(../img/spriteSonic.png); 
+				width: 1000px; 
+				height: 200px;
+			}
+
+
+			:root {
+				--blue: rgb(43, 43, 199);
+				--green: #00ff15; 
+			}
+
+
+			
+
+
+
+
+
+
+
+
+			/*Fuentes de Google*/
+
+			.kay-pho-du-regular {
+				font-family: "Kay Pho Du", serif;
+				font-weight: 400;
+				font-style: normal;
+			}
+
+			.kay-pho-du-medium {
+				font-family: "Kay Pho Du", serif;
+				font-weight: 500;
+				font-style: normal;
+			}
+
+			.kay-pho-du-semibold {
+				font-family: "Kay Pho Du", serif;
+				font-weight: 600;
+				font-style: normal;
+			}
+
+			.kay-pho-du-bold {
+				font-family: "Kay Pho Du", serif;
+				font-weight: 700;
+				font-style: normal;
+			}
+
+			.material-symbols-outlined {
+				font-variation-settings:
+				'FILL' 0,
+				'wght' 400,
+				'GRAD' 0,
+				'opsz' 24
+			}
+			
